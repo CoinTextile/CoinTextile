@@ -1,0 +1,1161 @@
+/* =========================
+   GENERAL STYLES
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fffaf3;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =========================
+   HEADER
+========================= */
+/* HEADER */
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 20px;
+    gap: 20px;
+    background-color: var(--purple);
+    color: var(--white);
+    border-bottom: 3px solid var(--gold);
+}
+.header h1 {
+    font-size: 28px;
+
+    font-weight: bold;
+
+    letter-spacing: 0.5px;
+
+    white-space: nowrap;
+}
+
+ 
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+/* NAVIGATION LINKS */
+.navbar a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 8px 0;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--gold);
+}
+
+/* UNDERLINE ANIMATION */
+.navbar a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--gold);
+    transition: width 0.3s ease;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 60px;
+
+    background-image:
+        linear-gradient(rgba(41, 33, 94, 0.75), rgba(31, 23, 72, 0.75)),
+        url('../image/1000189004.jpg');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+    padding: 25px;
+}
+
+.hero-content h2 {
+    font-size: 56px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+/* GENERAL BUTTON */
+.button {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: var(--gold);
+    color: var(--dark-purple);
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.button:hover {
+    background-color: var(--white);
+    color: var(--dark-purple);
+}
+
+/* =========================
+   POLYESTER COLLECTION
+========================= */
+
+.products {
+    padding: 80px 60px;
+
+    text-align: center;
+
+    background-color: #fffaf3;
+}
+
+.products h2 {
+    font-size: 36px;
+
+    color: #3b1f0f;
+
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    max-width: 750px;
+
+    margin: 0 auto 45px;
+
+    color: #666;
+
+    font-size: 17px;
+}
+
+
+/* =========================
+   PRODUCT CONTAINER
+========================= */
+
+.product-container {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================
+   PRODUCT CARD
+========================= */
+/* PRODUCT CARD */
+.product-card {
+    background-color: #ffffff;
+    border: 1px solid #e2def0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================
+   PRODUCT IMAGE
+========================= */
+
+.product-card img {
+    width: 100%;
+    height: 320px;
+
+    object-fit: cover;
+    object-position: center;
+
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.03);
+}
+
+
+/* =========================
+   PRODUCT INFORMATION
+========================= */
+
+.product-info {
+    padding: 25px;
+}
+.product-info p {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+/* =========================
+   FABRIC LENGTH
+========================= */
+
+.fabric-length {
+    color: #3b1f0f !important;
+
+    font-size: 16px !important;
+
+    margin-top: 10px;
+}
+
+.fabric-length strong {
+    color: #b77c1f;
+}
+
+/* ABOUT TEXT */
+.about-text {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.about-text h2 {
+    color: var(--dark-purple);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+/* =========================
+   SOCIAL MEDIA
+========================= */
+
+.social {
+    padding: 70px 30px;
+
+    text-align: center;
+}
+
+.social h2 {
+    font-size: 32px;
+
+    color: #29215e;
+
+    margin-bottom: 15px;
+}
+
+.social p {
+    margin-bottom: 30px;
+}
+
+.social-links {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+.social-links a {
+    padding: 12px 22px;
+
+    background-color: #3b1f0f;
+
+    color: white;
+
+    border-radius: 5px;
+
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    background-color: #d49b32;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+/* FOOTER */
+.footer {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: var(--purple);
+    color: var(--white);
+}
+.footer h3 {
+    color: #e8c27c;
+
+    margin-bottom: 10px;
+}
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+.header {
+    flex-direction: column;
+
+    gap: 15px;
+
+    padding: 25px 15px;
+
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 24px;
+}
+
+.header img {
+    width: 65px;
+    height: 65px;
+}
+
+.navbar {
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 15px;
+}
+
+    .hero {
+        padding: 50px 40px;
+    }
+
+    .hero-content h2 {
+        font-size: 44px;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .header {
+        flex-direction: column;
+
+        gap: 20px;
+
+        padding: 20px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 500px;
+
+        padding: 30px 20px;
+
+        background-position: center;
+    }
+
+    .hero-content h2 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .products {
+        padding: 60px 20px;
+    }
+
+    .products h2 {
+        font-size: 30px;
+    }
+
+    .section-intro {
+        font-size: 16px;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .product-card img {
+        height: 300px;
+    }
+
+    .about {
+        padding: 60px 20px;
+    }
+
+    .social {
+        padding: 50px 20px;
+    }
+}
+/* =========================
+   SHOP PAGE PRODUCT AREA
+========================= */
+
+.shop-header + .products {
+    padding-top: 60px;
+}
+/* =========================
+   CONTACT FORM
+========================= */
+
+form {
+    max-width: 600px;
+    margin: 30px auto 0;
+    text-align: left;
+}
+
+form p {
+    margin-bottom: 10px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    color: #3b1f0f;
+    margin-bottom: 5px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+
+    outline: none;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #d49b32;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form .button {
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+/* PRODUCT PRICE */
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #29215e;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+/* =========================
+   SHOP CTA
+========================= */
+
+.shop-cta {
+    padding: 80px 30px;
+
+    text-align: center;
+
+    background-color: #3b1f0f;
+
+    color: white;
+}
+
+.shop-cta-content {
+    max-width: 750px;
+
+    margin: 0 auto;
+}
+
+.shop-cta h2 {
+    font-size: 36px;
+
+    color: #e8c27c;
+
+    margin-bottom: 15px;
+}
+
+.shop-cta p {
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+}
+
+.shop-cta .button {
+    background-color: #d49b32;
+}
+
+.shop-cta .button:hover {
+    background-color: #b77c1f;
+}
+/* =========================
+   WHY CHOOSE US
+========================= */
+
+.why-us {
+    padding: 80px 30px;
+
+    text-align: center;
+
+    background-color: #fffaf3;
+}
+/* WHY CHOOSE US HEADING */
+.why-us h2 {
+    color: var(--dark-purple);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.benefits {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+}
+
+.benefit {
+    background-color: white;
+
+    padding: 35px 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+
+    transition: transform 0.3s ease;
+}
+
+.benefit:hover {
+    transform: translateY(-6px);
+}
+
+.benefit h3 {
+    font-size: 22px;
+
+    color: #3b1f0f;
+
+    margin-bottom: 12px;
+}
+
+.benefit p {
+    color: #666;
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   WHY US - TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .benefits {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+    }
+
+}
+/* =========================
+   MOBILE - CTA & WHY US
+========================= */
+
+@media (max-width: 600px) {
+
+    .shop-cta {
+        padding: 60px 20px;
+    }
+
+    .shop-cta h2 {
+        font-size: 30px;
+    }
+
+    .shop-cta p {
+        font-size: 16px;
+    }
+
+
+    .why-us {
+        padding: 60px 20px;
+    }    .benefit {
+        padding: 30px 20px;
+    }
+
+}
+/* =========================
+   ANNOUNCEMENT BAR
+========================= */
+
+.announcement-bar {
+    background-color: #29215e;
+
+    color: #ffffff;
+
+    text-align: center;
+
+    padding: 12px 15px;
+
+    font-size: 14px;
+
+    font-weight: bold;
+}
+
+.announcement-bar p {
+    margin: 0;
+}
+/* =========================
+   PRODUCT BADGE
+========================= */
+/* PRODUCT AVAILABILITY */
+.availability {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #2e7d32;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 6px 0 10px;
+}
+.availability-dot {
+    width: 9px;
+
+    height: 9px;
+
+    display: inline-block;
+
+    background-color: #28a745;
+
+    border-radius: 50%;
+}
+/* =========================
+   ORDER DETAILS
+========================= */
+
+.order-details {
+    color: #777 !important;
+
+    font-size: 13px !important;
+
+    font-style: italic;
+
+    margin-bottom: 12px !important;
+}
+/* =========================
+   COIN TEXTILE COLOR THEME
+========================= */
+
+:root {
+    --purple: #29215e;
+    --dark-purple: #1f1748;
+    --white: #ffffff;
+    --light-purple: #f4f1fa;
+    --gold: #d4af37;
+}
+
+/* Header */
+.header {
+    background-color: var(--purple);
+    border-bottom: 3px solid var(--gold);
+}
+
+/* Main buttons */
+.product-button:hover {
+    background-color: var(--dark-purple);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+/* Section backgrounds */
+.why-us,
+.about-section {
+    background-color: var(--light-purple);
+}
+
+/* Footer links */
+.footer a {
+    color: var(--white);
+}
+
+.footer a:hover {
+    color: var(--gold);
+}
+
+.logo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+/* MAKE COIN TEXTILE LOGO LARGER */
+
+.logo {
+    width: 300px;
+    max-width: 90%;
+    height: auto;
+    object-fit: contain;
+    margin: 15px auto;
+}
+/* =========================
+   COIN TEXTILE LOGO DESIGN
+========================= */
+.header .logo {
+    display: block;
+    width: 450px;
+    max-width: 95%;
+    height: auto;
+    object-fit: contain;
+    border: none;
+    border-radius: 0;
+    margin: 0 auto;
+}
+
+.header h1 {
+    display: none;
+}
+/* Mobile logo adjustment */
+@media (max-width: 600px) {
+    .header .logo {
+        width: 340px;
+        max-width: 95%;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+}
+/* HERO CONTENT */
+.hero-content {
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.35);
+}
+/* PRODUCT TITLE */
+
+.product-info h3 {
+    color: var(--dark-purple);
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+/* PRODUCT PRICE */
+.product-info .price {
+    color: var(--purple);
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+/* WHY CHOOSE US */
+.why-us h2 {
+    color: var(--dark-purple);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.why-us > p {
+    max-width: 800px;
+    margin: 0 auto 25px;
+}
+/* WHY CHOOSE US ITEMS */
+.why-us .benefit {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.why-us .benefit:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+/* FOOTER SPACING */
+.footer {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer p {
+    margin-bottom: 10px;
+    line-height: 1.8;
+}
+/* WHATSAPP CONTACT BUTTON */
+/* WHATSAPP BUTTON */
+.whatsapp-button {
+    display: inline-block;
+    background-color: #25D366;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.whatsapp-button:hover {
+    background-color: #1da851;
+    color: #ffffff;
+}
+/* CONTACT FORM IMPROVEMENT */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    max-width: 600px;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+.contact-form .button {
+    border: none;
+    cursor: pointer;
+}
+/* CONTACT FORM MOBILE */
+@media (max-width: 600px) {
+    .contact-form input,
+    .contact-form textarea {
+        max-width: 100%;
+    }
+
+    .contact-form .button {
+        width: 100%;
+    }
+}
+/* PRODUCT BADGE */
+.product-badge {
+    display: inline-block;
+    background-color: var(--purple);
+    color: var(--white);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    margin: 15px 0 10px 15px;
+}
+
+.product-info strong {
+    color: var(--dark-purple);
+}
+/* ORDER BUTTON */
+.product-button {
+    display: inline-block;
+    margin-top: 10px;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: bold;
+    background-color: var(--purple);
+    color: var(--white);
+    padding: 10px 20px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+/* SHOP MOBILE LAYOUT */
+@media (max-width: 600px) {
+    .products {
+        padding: 30px 15px;
+    }
+
+    .product-card {
+        width: 100%;
+    }
+
+    .product-info {
+        padding: 15px;
+    }
+
+    .product-button {
+        width: 100%;
+    }
+}
+/* SHOP HEADER */
+.shop-header {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: var(--light-purple);
+}
+
+.shop-header h2 {
+    color: var(--dark-purple);
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.shop-header p {
+    max-width: 750px;
+    margin: 0 auto 10px;
+    font-size: 17px;
+    line-height: 1.7;
+}
+/* ABOUT TEXT */
+
+.about-text p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+/* ABOUT COLLECTION IMAGES */
+.about img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.about img:hover {
+    transform: scale(1.02);
+}
+/* ABOUT MOBILE */
+@media (max-width: 600px) {
+    .about {
+        padding: 30px 15px;
+    }
+
+    .about-text h2 {
+        font-size: 28px;
+    }
+
+    .about-text p {
+        font-size: 16px;
+    }
+
+    .about img {
+        border-radius: 5px;
+    }
+}/* MOBILE NAVIGATION */
+@media (max-width: 600px) {
+    .navbar {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+        padding: 6px 4px;
+    }
+}
+/* MOBILE ANNOUNCEMENT BAR */
+@media (max-width: 600px) {
+    .announcement-bar {
+        padding: 8px 12px;
+    }
+
+    .announcement-bar p {
+        font-size: 13px;
+        text-align: center;
+    }
+}
+
+/* =================================
+   FINAL COIN TEXTILE DESIGN FIXES
+================================= */
+
+/* Consistent brand colors */
+:root {
+    --purple: #29215e;
+    --dark-purple: #1f1748;
+    --white: #ffffff;
+    --light-purple: #f4f1fa;
+    --gold: #d4af37;
+}
+
+/* General page styling */
+body {
+    background-color: var(--white);
+    color: #333333;
+}
+
+/* Consistent section headings */
+.products h2,
+.why-us h2,
+.about-text h2,
+.shop-header h2 {
+    color: var(--purple);
+}
+
+/* Consistent product section */
+.products {
+    background-color: var(--white);
+    padding: 70px 30px;
+}
+
+/* Consistent About section */
+.about {
+    background-color: var(--light-purple);
+    padding: 70px 30px;
+}
+
+.about-text {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Consistent social links */
+.social-links a {
+    background-color: var(--purple);
+    color: var(--white);
+}
+
+.social-links a:hover {
+    background-color: var(--gold);
+    color: var(--dark-purple);
+}
+
+/* Contact information section */
+.contact-information {
+    display: block;
+    width: 100%;
+    padding: 50px 25px;
+    background-color: var(--light-purple);
+    text-align: center;
+}
+
+/* WhatsApp button */
+.whatsapp-button {
+    display: inline-block;
+    background-color: #25D366;
+    color: var(--white);
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.whatsapp-button:hover {
+    background-color: #1da851;
+    color: var(--white);
+}
+
+/* Contact form */
+.contact-form {
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid var(--purple);
+    border-color: var(--purple);
+}
+
+/* Footer consistency */
+.footer {
+    background-color: var(--dark-purple);
+    color: var(--white);
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer h3 {
+    color: var(--gold);
+}
+
+/* Mobile improvements */
+@media (max-width: 600px) {
+
+    .products {
+        padding: 40px 15px;
+    }
+
+    .about {
+        padding: 40px 15px;
+    }
+
+    .contact-information {
+        padding: 35px 15px;
+    }
+
+    .contact-form {
+        padding: 0 5px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .navbar {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+}

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us - Coin Textile</title>
+<meta name="description" content="Contact Coin Textile in Douala, Cameroon, for questions and orders on our 6-yard polyester fabric collection.">
+    <link rel="stylesheet" href="css/Style.css">
+
+</head>
+
+
+<body>
+<!-- ANNOUNCEMENT BAR -->
+
+<div class="announcement-bar">
+
+    <p>
+        Discover Our Beautiful 6-Yard Polyester Collection!
+    </p>
+
+</div>
+
+    <!-- HEADER -->
+
+  
+<header class="header">
+
+    <div class="logo-container">
+        <h1>Coin Textile</h1>
+        <img
+            src="image/Screenshot_20261116-091857_Drive~2.jpg"
+            alt="Coin Textile logo"
+            class="logo"
+        >
+    </div>
+
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+
+</header>
+
+
+
+    <!-- CONTACT HEADER -->
+
+    <section class="shop-header">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Have a question about our fabrics?
+            We would love to hear from you.
+        </p>
+
+    </section>
+
+
+
+    <!-- CONTACT INFORMATION -->
+
+<section class="contact-information">
+
+        <div class="about-text">
+
+            <h2>Get In Touch</h2>
+
+            <p>
+                If you have questions about our polyester fabrics,
+                products, availability, or orders, please contact us.
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                dfomou@gmail.com
+            </p>
+
+            <p>
+                <strong>WhatsApp:</strong>
+                <a
+                    href="https://wa.me/23775640283?text=Hello%20Coin%20Textile!%20I%20would%20like%20to%20know%20more%20about%20your%20polyester%20fabrics."
+                    class="whatsapp-button"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Chat With Us on WhatsApp
+                </a>
+            </p>
+
+            <p>
+                <strong>Location:</strong>
+                Douala, Cameroon
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CONTACT FORM -->
+<section class="about">
+
+    <div class="about-text">
+
+        <h2>Ordering Information</h2>
+
+        <p>
+            For orders, please include the fabric you are interested in,
+            the quantity you need, and your preferred contact information.
+        </p>
+
+        <p>
+            Our polyester fabrics are available in 6-yard lengths.
+            Contact us through WhatsApp for availability and order details.
+        </p>
+
+    </div>
+
+</section>
+    <section class="products">
+
+        <div class="about-text">
+
+            <h2>Send Us a Message</h2>
+
+            <form class="contact-form" onsubmit="sendToWhatsApp(event)">
+
+                <p>
+                    <label for="name">Your Name</label>
+                </p>
+
+                <p>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name">
+                </p>
+
+
+                <p>
+                    <label for="email">Your Email</label>
+                </p>
+
+                <p>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email">
+                </p>
+
+
+                <p>
+                    <label for="message">Your Message</label>
+                </p>
+
+                <p>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message here"></textarea>
+                </p>
+
+
+                <button type="submit" class="button">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+  <footer class="footer">
+
+    <h3>Coin Textile</h3>
+
+    <p>
+        Beautiful African fabrics celebrating culture and creativity.
+    </p>
+
+    <p>
+        &copy; 2026 Coin Textile. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<script>
+function sendToWhatsApp(event) {
+    event.preventDefault();
+
+    const form = event.currentTarget;
+
+    if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+    }
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    const whatsappMessage =
+        `Hello Coin Textile!
+
+Name: ${name}
+Email: ${email}
+Message: ${message}`;
+
+    const whatsappURL =
+        "https://wa.me/23775640283?text=" +
+        encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
+}
+</script>
+
+</body>
+
+</html>
